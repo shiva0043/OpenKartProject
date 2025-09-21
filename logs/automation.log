@@ -1,27 +1,86 @@
-2024-05-09 06:50:17 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
-2024-05-09 06:50:17 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
-2024-05-09 06:50:18 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
-2024-05-09 06:50:18 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
-2024-05-09 06:50:19 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
-2024-05-09 06:50:19 INFO  TC001_AccountRegistrationTest:47 - Test passed
-2024-05-09 06:50:19 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
-2024-05-09 06:50:23 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
-2024-05-09 06:50:25 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
-2024-05-09 07:07:24 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
-2024-05-09 07:07:24 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
-2024-05-09 07:07:24 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
-2024-05-09 07:07:24 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
-2024-05-09 07:07:26 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
-2024-05-09 07:07:26 INFO  TC001_AccountRegistrationTest:47 - Test passed
-2024-05-09 07:07:26 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
-2024-05-09 07:07:30 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
-2024-05-09 07:07:32 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
-2024-05-09 07:10:46 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
-2024-05-09 07:10:46 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
-2024-05-09 07:10:47 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
-2024-05-09 07:10:47 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
-2024-05-09 07:10:48 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
-2024-05-09 07:10:48 INFO  TC001_AccountRegistrationTest:47 - Test passed
-2024-05-09 07:10:48 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
-2024-05-09 07:10:53 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
-2024-05-09 07:10:55 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2025-09-21 13:25:19 INFO  Utils:112 - [TestNG] Running:
+  D:\Eclipse pro1\OpencartV121\master.xml
+
+2025-09-21 13:25:34 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2025-09-21 13:25:55 INFO  TC_004_Search:16 - **** TC004 search started ****
+2025-09-21 13:32:26 INFO  Utils:112 - [TestNG] Running:
+  D:\Eclipse pro1\OpencartV121\master.xml
+
+2025-09-21 13:32:31 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2025-09-21 13:32:33 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2025-09-21 13:32:38 INFO  TC_004_Search:16 - **** TC004 search started ****
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 6 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 16 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 4 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\sivap\AppData\Local\Temp\testng-eclipse--53019934\testng-customsuite.xml
+
+2025-09-21 13:34:51 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 9 ms.
+2025-09-21 13:34:51 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.SuiteHTMLReporter@3918c187: 74 ms
+2025-09-21 13:34:51 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@6b5894c8: 138 ms
+2025-09-21 13:34:51 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@47dbb1e2: 32 ms
+2025-09-21 13:34:51 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@470a696f: 27 ms
+2025-09-21 13:34:51 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@51850751: 16 ms
+2025-09-21 13:34:51 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@34a97744: 13 ms
+2025-09-21 13:34:51 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@4275c20c: 0 ms
+2025-09-21 13:36:32 INFO  Utils:112 - [TestNG] Running:
+  D:\Eclipse pro1\OpencartV121\master.xml
+
+2025-09-21 13:36:38 INFO  TC_004_Search:51 - **** TC004 search started ****
+2025-09-21 13:36:48 INFO  TC_004_Search:20 - ****** Startign TC_002_LoginTest *****
+2025-09-21 13:36:51 INFO  TC_004_Search:45 - ****** Finished TC_002_LoginTest *****
+2025-09-21 13:46:36 INFO  Utils:112 - [TestNG] Running:
+  D:\Eclipse pro1\OpencartV121\master.xml
+
+2025-09-21 13:46:42 INFO  TC_004_Search:51 - **** TC004 search started ****
+2025-09-21 13:46:52 INFO  TC_004_Search:20 - ****** Startign TC_002_LoginTest *****
+2025-09-21 13:46:55 INFO  TC_004_Search:45 - ****** Finished TC_002_LoginTest *****
+2025-09-21 13:50:22 INFO  Utils:112 - [TestNG] Running:
+  D:\Eclipse pro1\OpencartV121\master.xml
+
+2025-09-21 13:50:28 INFO  TC_004_Search:57 - **** TC004 search started ****
+2025-09-21 13:50:38 INFO  TC_004_Search:26 - ****** Startign TC_002_LoginTest *****
+2025-09-21 13:50:41 INFO  TC_004_Search:51 - ****** Finished TC_002_LoginTest *****
+2025-09-21 13:54:28 INFO  Utils:112 - [TestNG] Running:
+  D:\Eclipse pro1\OpencartV121\master.xml
+
+2025-09-21 13:54:35 INFO  TC_004_Search:57 - **** TC004 search started ****
+2025-09-21 13:54:36 INFO  TC_004_Search:85 - ** Product listing has elements other than search **
+2025-09-21 13:54:36 INFO  TC_004_Search:99 - **** TC004 search finished ****
+2025-09-21 13:54:36 INFO  TC_004_Search:26 - ****** Startign TC_002_LoginTest *****
+2025-09-21 13:54:39 INFO  TC_004_Search:51 - ****** Finished TC_002_LoginTest *****
+2025-09-21 13:57:20 INFO  Utils:112 - [TestNG] Running:
+  D:\Eclipse pro1\OpencartV121\master.xml
+
+2025-09-21 13:57:27 INFO  TC_004_Search:57 - **** TC004 search started ****
+2025-09-21 13:57:29 INFO  TC_004_Search:85 - ** Product listing has elements other than search **
+2025-09-21 13:57:29 INFO  TC_004_Search:99 - **** TC004 search finished ****
+2025-09-21 13:57:29 INFO  TC_004_Search:26 - ****** Startign TC_002_LoginTest *****
+2025-09-21 13:57:31 INFO  TC_004_Search:51 - ****** Finished TC_002_LoginTest *****

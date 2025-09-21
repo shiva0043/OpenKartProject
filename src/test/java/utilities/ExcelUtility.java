@@ -1,6 +1,7 @@
 package utilities;
 
 
+import java.awt.FontFormatException;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
@@ -63,10 +64,11 @@ public class ExcelUtility {
 		row=sheet.getRow(rownum);
 		cell=row.getCell(colnum);
 		
-		DataFormatter formatter = new DataFormatter();
+		DataFormatter formatter = new DataFormatter(); //helps to bridge the gap between raw data stored in excel cell and data provided to user
 		String data;
 		try{
 		data = formatter.formatCellValue(cell); //Returns the formatted value of a cell as a String regardless of the cell type.
+		
 		}
 		catch(Exception e)
 		{
