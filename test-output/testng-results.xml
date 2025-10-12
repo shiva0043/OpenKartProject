@@ -2,18 +2,26 @@
 <testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-09-21T13:57:20 IST" name="Master Suite" finished-at="2025-09-21T13:57:31 IST" duration-ms="10972">
+  <suite started-at="2025-10-12T12:57:06 IST" name="Master Suite" finished-at="2025-10-12T12:57:17 IST" duration-ms="10659">
     <groups>
       <group name="Master">
-        <method signature="TC_004_Search.verify_login()[pri:0, instance:testCases.TC_004_Search@1dd6d4b7]" name="verify_login" class="testCases.TC_004_Search"/>
+        <method signature="TC002_LoginTest.verify_login()[pri:0, instance:testCases.TC002_LoginTest@3724af13]" name="verify_login" class="testCases.TC002_LoginTest"/>
+        <method signature="TC005_Cartpage1.printAllTableElements()[pri:0, instance:testCases.TC005_Cartpage1@424ebba3]" name="printAllTableElements" class="testCases.TC005_Cartpage1"/>
       </group> <!-- Master -->
       <group name="Sanity">
-        <method signature="TC_004_Search.verify_login()[pri:0, instance:testCases.TC_004_Search@1dd6d4b7]" name="verify_login" class="testCases.TC_004_Search"/>
+        <method signature="TC002_LoginTest.verify_login()[pri:0, instance:testCases.TC002_LoginTest@3724af13]" name="verify_login" class="testCases.TC002_LoginTest"/>
+        <method signature="TC005_Cartpage1.printAllTableElements()[pri:0, instance:testCases.TC005_Cartpage1@424ebba3]" name="printAllTableElements" class="testCases.TC005_Cartpage1"/>
       </group> <!-- Sanity -->
     </groups>
-    <test started-at="2025-09-21T13:57:20 IST" name="Test" finished-at="2025-09-21T13:57:31 IST" duration-ms="10972">
-      <class name="testCases.TC_004_Search">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_004_Search@1dd6d4b7]" started-at="2025-09-21T13:57:21 IST" name="setup" finished-at="2025-09-21T13:57:27 IST" duration-ms="6150" status="PASS">
+    <test started-at="2025-10-12T12:57:06 IST" name="Test" finished-at="2025-10-12T12:57:17 IST" duration-ms="10659">
+      <class name="testCases.TC005_Cartpage1">
+        <test-method signature="printAllTableElements()[pri:0, instance:testCases.TC005_Cartpage1@424ebba3]" started-at="2025-10-12T12:57:16 IST" name="printAllTableElements" finished-at="2025-10-12T12:57:17 IST" duration-ms="911" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- printAllTableElements -->
+      </class> <!-- testCases.TC005_Cartpage1 -->
+      <class name="testCases.TC002_LoginTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_LoginTest@3724af13]" started-at="2025-10-12T12:57:07 IST" name="setup" finished-at="2025-10-12T12:57:13 IST" duration-ms="6384" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -29,19 +37,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="searchwithValidProduct()[pri:0, instance:testCases.TC_004_Search@1dd6d4b7]" started-at="2025-09-21T13:57:27 IST" name="searchwithValidProduct" finished-at="2025-09-21T13:57:29 IST" duration-ms="1562" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- searchwithValidProduct -->
-        <test-method signature="verify_login()[pri:0, instance:testCases.TC_004_Search@1dd6d4b7]" started-at="2025-09-21T13:57:29 IST" name="verify_login" finished-at="2025-09-21T13:57:31 IST" duration-ms="2247" status="PASS">
+        <test-method signature="verify_login()[pri:0, instance:testCases.TC002_LoginTest@3724af13]" started-at="2025-10-12T12:57:13 IST" name="verify_login" finished-at="2025-10-12T12:57:16 IST" duration-ms="2253" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verify_login -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_004_Search@1dd6d4b7]" started-at="2025-09-21T13:57:31 IST" name="tearDown" finished-at="2025-09-21T13:57:31 IST" duration-ms="515" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC002_LoginTest@3724af13]" started-at="2025-10-12T12:57:17 IST" name="tearDown" finished-at="2025-10-12T12:57:17 IST" duration-ms="572" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- testCases.TC_004_Search -->
+      </class> <!-- testCases.TC002_LoginTest -->
     </test> <!-- Test -->
   </suite> <!-- Master Suite -->
 </testng-results>

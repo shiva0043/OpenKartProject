@@ -9,6 +9,7 @@ import java.time.Duration;
 import java.util.Date;
 import java.util.Properties;
 
+import org.apache.commons.io.output.BrokenWriter;
 import org.apache.commons.lang3.RandomStringUtils;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.Platform;
@@ -20,129 +21,138 @@ import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.remote.CapabilityType;
 import org.openqa.selenium.remote.DesiredCapabilities;
 import org.openqa.selenium.remote.RemoteWebDriver;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.AfterClass;
+import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeClass;
+import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Parameters;
 
+import net.bytebuddy.asm.Advice.This;
 
-import org.apache.logging.log4j.LogManager;  //Log4j
-import org.apache.logging.log4j.Logger;  //Log4j
-
+import org.apache.logging.log4j.LogManager; //Log4j
+import org.apache.logging.log4j.Logger; //Log4j
 
 public class BaseClass {
 
-public static WebDriver driver;
-public Logger logger;  //Log4j
-public Properties p;
-	
-	@BeforeClass(groups= {"Sanity","Regression","Master"})
-	@Parameters({"os","browser"})
-	public void setup(String os, String br) throws IOException
-	{
-		//Loading config.properties file
-		FileReader file=new FileReader("./src//test//resources//config.properties");
-		p=new Properties();
+	public static WebDriver driver;
+	public Logger logger = LogManager.getLogger(getClass()); // Log4j
+	public Properties p;
+	public WebDriverWait exWait;
+
+	@BeforeTest(groups = { "Sanity", "Regression", "Master" })
+	@Parameters({ "os", "browser" })
+	public void setup(String os, String br) throws IOException {
+		// Loading config.properties file
+		FileReader file = new FileReader("./src//test//resources//config.properties");
+		p = new Properties();
 		p.load(file);
-				
-		logger=LogManager.getLogger(this.getClass());  //lOG4J2
-				
-		if(p.getProperty("execution_env").equalsIgnoreCase("remote"))
-		{
-			DesiredCapabilities capabilities=new DesiredCapabilities();
-			
-			//os
-			if(os.equalsIgnoreCase("windows"))
-			{
+
+		//logger = LogManager.getLogger(this.class()); // lOG4J2 - this will be used when we use @Before class annotation
+		//as we used @Beforetest annotation - logger shouldn't be null and needs to be initialized before the setup method
+
+		if (p.getProperty("execution_env").equalsIgnoreCase("remote")) {
+			DesiredCapabilities capabilities = new DesiredCapabilities();
+
+			// os
+			if (os.equalsIgnoreCase("windows")) {
 				capabilities.setPlatform(Platform.WIN11);
-			}
-			else if(os.equalsIgnoreCase("linux"))
-			{
+			} else if (os.equalsIgnoreCase("linux")) {
 				capabilities.setPlatform(Platform.LINUX);
-				
-			}
-			else if (os.equalsIgnoreCase("mac"))
-			{
+
+			} else if (os.equalsIgnoreCase("mac")) {
 				capabilities.setPlatform(Platform.MAC);
-			}
-			else
-			{
+			} else {
 				System.out.println("No matching os");
 				return;
 			}
-			
-			//browser
-			switch(br.toLowerCase())
-			{
-			case "chrome": capabilities.setBrowserName("chrome"); break;
-			case "edge": capabilities.setBrowserName("MicrosoftEdge"); break;
-			case "firefox": capabilities.setBrowserName("firefox"); break;
-			default: System.out.println("No matching browser"); return;
-			}
-			
-			driver=new RemoteWebDriver(new URL("http://localhost:4444/wd/hub"),capabilities);
-		}
-		
-				
-		if(p.getProperty("execution_env").equalsIgnoreCase("local"))
-		{
 
-			switch(br.toLowerCase())
-			{
-			case "chrome" : driver=new ChromeDriver(); break;
-			case "edge" : driver=new EdgeDriver(); break;
-			case "firefox": driver=new FirefoxDriver(); break;
-			default : System.out.println("Invalid browser name.."); return;
+			// browser
+			switch (br.toLowerCase()) {
+			case "chrome":
+				capabilities.setBrowserName("chrome");
+				break;
+			case "edge":
+				capabilities.setBrowserName("MicrosoftEdge");
+				break;
+			case "firefox":
+				capabilities.setBrowserName("firefox");
+				break;
+			default:
+				System.out.println("No matching browser");
+				return;
+			}
+
+			driver = new RemoteWebDriver(new URL("http://localhost:4444/wd/hub"), capabilities);
+		}
+
+		if (p.getProperty("execution_env").equalsIgnoreCase("local")) {
+
+			switch (br.toLowerCase()) {
+			case "chrome":
+				driver = new ChromeDriver();
+				break;
+			case "edge":
+				driver = new EdgeDriver();
+				break;
+			case "firefox":
+				driver = new FirefoxDriver();
+				break;
+			default:
+				System.out.println("Invalid browser name..");
+				return;
 			}
 		}
-		
-			
+
 		driver.manage().deleteAllCookies();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
-		
+
 		driver.get(p.getProperty("appURL2")); // reading url from properties file.
 		driver.manage().window().maximize();
 	}
-	
-	@AfterClass(groups= {"Sanity","Regression","Master"})
-	public void tearDown()
-	{
+
+	@AfterTest(groups = { "Sanity", "Regression", "Master" })
+	public void tearDown() {
 		driver.quit();
 	}
-	
-	public String randomeString()
-	{
-		String generatedstring=RandomStringUtils.randomAlphabetic(5);
+
+	public String randomeString() {
+		String generatedstring = RandomStringUtils.randomAlphabetic(5);
 		return generatedstring;
 	}
-	
-	public String randomeNumber()
-	{
-		String generatednumber=RandomStringUtils.randomNumeric(10);
+
+	public String randomeNumber() {
+		String generatednumber = RandomStringUtils.randomNumeric(10);
 		return generatednumber;
 	}
-	
-	public String randomeAlphaNumberic()
-	{
-		String generatedstring=RandomStringUtils.randomAlphabetic(3);
-		String generatednumber=RandomStringUtils.randomNumeric(3);
-		return (generatedstring+"@"+generatednumber);
+
+	public String randomeAlphaNumberic() {
+		String generatedstring = RandomStringUtils.randomAlphabetic(3);
+		String generatednumber = RandomStringUtils.randomNumeric(3);
+		return (generatedstring + "@" + generatednumber);
 	}
 	
+	
+	//initializing the explicit wait - can be used by different classes
+	public WebDriverWait setUpwait(int timeInSeconds) {
+		exWait = new WebDriverWait(driver,Duration.ofSeconds(timeInSeconds));
+		return exWait;
+	}
+
 	public String captureScreen(String tname) throws IOException {
 
 		String timeStamp = new SimpleDateFormat("yyyyMMddhhmmss").format(new Date());
-				
+
 		TakesScreenshot takesScreenshot = (TakesScreenshot) driver;
 		File sourceFile = takesScreenshot.getScreenshotAs(OutputType.FILE);
-		
-		String targetFilePath=System.getProperty("user.dir")+"\\screenshots\\" + tname + "_" + timeStamp + ".png";
-		File targetFile=new File(targetFilePath);
-		
+
+		String targetFilePath = System.getProperty("user.dir") + "\\screenshots\\" + tname + "_" + timeStamp + ".png";
+		File targetFile = new File(targetFilePath);
+
 		sourceFile.renameTo(targetFile);
-			
+
 		return targetFilePath;
 
 	}
-	
-	
+
 }

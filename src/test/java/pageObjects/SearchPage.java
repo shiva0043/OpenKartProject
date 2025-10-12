@@ -56,8 +56,6 @@ public class SearchPage extends BasePage {
 		return productListing;
 	}
 	
-
-	
 	//click on the home button search
 	public void clickHomeSearch() {
 		searchHomeButton.click();
