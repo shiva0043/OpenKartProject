@@ -1,7 +1,6 @@
 package utilities;
 
 
-import java.awt.FontFormatException;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
@@ -92,8 +91,9 @@ public class ExcelUtility {
 		fi=new FileInputStream(path);
 		workbook=new XSSFWorkbook(fi);
 			
-		if(workbook.getSheetIndex(sheetName)==-1) // If sheet not exists then create new Sheet
-			workbook.createSheet(sheetName);
+		if(workbook.getSheetIndex(sheetName)==-1) { // If sheet not exists then create new Sheet
+			workbook.createSheet(sheetName);}
+		
 		sheet=workbook.getSheet(sheetName);
 					
 		if(sheet.getRow(rownum)==null)   // If row not exists then create new Row
